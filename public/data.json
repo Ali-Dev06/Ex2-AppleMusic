@@ -1,0 +1,1254 @@
+{
+  "feed": {
+    "author": {
+      "name": {
+        "label": "iTunes Store"
+      },
+      "uri": {
+        "label": "http://www.apple.com/itunes/"
+      }
+    },
+    "entry": [
+      {
+        "im:name": {
+          "label": "Choosin' Texas"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Choosin' Texas - Single"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/choosin-texas-single/1844932149?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$1.29",
+          "attributes": {
+            "amount": "1.29",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2025 SAWGOD Records/Columbia"
+        },
+        "title": {
+          "label": "Choosin' Texas - Ella Langley"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=2",
+          "attributes": {
+            "im:id": "1844932150"
+          }
+        },
+        "im:artist": {
+          "label": "Ella Langley",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/ella-langley/1384373733?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6",
+            "term": "Country",
+            "scheme": "https://music.apple.com/us/genre/music-country/id6?uo=2",
+            "label": "Country"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-10-17T05:00:00-07:00",
+          "attributes": {
+            "label": "October 17, 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Babydoll"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Babydoll - Single"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/babydoll-single/6794168372?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$1.29",
+          "attributes": {
+            "amount": "1.29",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2026 Jamie Miller, under exclusive license to Republic Records, a division of UMG Recordings, Inc."
+        },
+        "title": {
+          "label": "Babydoll - Jamie Miller"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/babydoll/6794168372?i=6794168373&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0f/a6/4c0fa6ea-c3d4-cfe3-8ceb-11dfffb2f53b/mzaf_131464960054833274.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/babydoll/6794168372?i=6794168373&uo=2",
+          "attributes": {
+            "im:id": "6794168373"
+          }
+        },
+        "im:artist": {
+          "label": "Jamie Miller",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/jamie-miller/381183610?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "14",
+            "term": "Pop",
+            "scheme": "https://music.apple.com/us/genre/music-pop/id14?uo=2",
+            "label": "Pop"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-08-07T05:00:00-07:00",
+          "attributes": {
+            "label": "August 7, 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "War"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/2a/d6/112ad626-37bb-8505-fd1f-c6bb6ee58c3e/mzi.astgcjol.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/2a/d6/112ad626-37bb-8505-fd1f-c6bb6ee58c3e/mzi.astgcjol.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/2a/d6/112ad626-37bb-8505-fd1f-c6bb6ee58c3e/mzi.astgcjol.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Hypnotic Brass Ensemble"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/hypnotic-brass-ensemble/313742178?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$1.29",
+          "attributes": {
+            "amount": "1.29",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2009 Honest Jon's"
+        },
+        "title": {
+          "label": "War - Hypnotic Brass Ensemble"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/war/313742178?i=313742198&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/e9/20/afe9203e-5568-53a2-27c8-dd40558ae2c1/mzaf_3427851474662572903.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/war/313742178?i=313742198&uo=2",
+          "attributes": {
+            "im:id": "313742198"
+          }
+        },
+        "im:artist": {
+          "label": "Hypnotic Brass Ensemble",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/hypnotic-brass-ensemble/256683988?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "11",
+            "term": "Jazz",
+            "scheme": "https://music.apple.com/us/genre/music-jazz/id11?uo=2",
+            "label": "Jazz"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2009-05-08T00:00:00-07:00",
+          "attributes": {
+            "label": "May 8, 2009"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Flower In A Hurricane"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Grand Theft Auto VI: The Album"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album/6812476961?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.69",
+          "attributes": {
+            "amount": "0.69",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2026 Atlantic Recording Corporation and Take-Two Interactive Software, Inc."
+        },
+        "title": {
+          "label": "Flower In A Hurricane - Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/db/77/6bdb7742-9e6d-88b1-f950-8e4647a54873/mzaf_6079466096977070813.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2",
+          "attributes": {
+            "im:id": "6812477273"
+          }
+        },
+        "im:artist": {
+          "label": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/justice/145072812?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "20",
+            "term": "Alternative",
+            "scheme": "https://music.apple.com/us/genre/music-alternative/id20?uo=2",
+            "label": "Alternative"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-11-20T04:00:00-07:00",
+          "attributes": {
+            "label": "November 20, 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Stop The Wedding!"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Stop The Wedding! - Single"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/stop-the-wedding-single/6795697684?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.69",
+          "attributes": {
+            "amount": "0.69",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2026 Ashe, under exclusive license to Atlantic Recording Corporation"
+        },
+        "title": {
+          "label": "Stop The Wedding! - Ashe"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=2",
+          "attributes": {
+            "im:id": "6795697687"
+          }
+        },
+        "im:artist": {
+          "label": "Ashe",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/ashe/1234718215?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "14",
+            "term": "Pop",
+            "scheme": "https://music.apple.com/us/genre/music-pop/id14?uo=2",
+            "label": "Pop"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-08-07T05:00:00-07:00",
+          "attributes": {
+            "label": "August 7, 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "All I Want for Christmas Is You"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Merry Christmas"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/merry-christmas/585972750?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.69",
+          "attributes": {
+            "amount": "0.69",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 1994 Sony Music Entertainment"
+        },
+        "title": {
+          "label": "All I Want for Christmas Is You - Mariah Carey"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2",
+          "attributes": {
+            "im:id": "585972803"
+          }
+        },
+        "im:artist": {
+          "label": "Mariah Carey",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/mariah-carey/91853?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1086",
+            "term": "Christmas: Pop",
+            "scheme": "https://music.apple.com/us/genre/music-holiday-christmas-pop/id1086?uo=2",
+            "label": "Christmas: Pop"
+          }
+        },
+        "im:releaseDate": {
+          "label": "1994-10-28T00:00:00-07:00",
+          "attributes": {
+            "label": "October 28, 1994"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Last Thing You Need"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Grand Theft Auto VI: The Album"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album/6812476961?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.69",
+          "attributes": {
+            "amount": "0.69",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2026 Atlantic Recording Corporation and Take-Two Interactive Software, Inc."
+        },
+        "title": {
+          "label": "Last Thing You Need - Morgan Wallen"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/60/58/1760580d-0628-04e9-53d3-28d4ae5d9920/mzaf_12125293753992336654.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290&uo=2",
+          "attributes": {
+            "im:id": "6812477290"
+          }
+        },
+        "im:artist": {
+          "label": "Morgan Wallen",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/morgan-wallen/829142092?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6",
+            "term": "Country",
+            "scheme": "https://music.apple.com/us/genre/music-country/id6?uo=2",
+            "label": "Country"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-09-17T00:00:00-07:00",
+          "attributes": {
+            "label": "September 17, 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Who Is Your God"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b5/31/25b5315e-4bc9-fd0a-4457-b1d7d39dd2e1/artwork.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b5/31/25b5315e-4bc9-fd0a-4457-b1d7d39dd2e1/artwork.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b5/31/25b5315e-4bc9-fd0a-4457-b1d7d39dd2e1/artwork.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Who Is Your God - Single"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/who-is-your-god-single/6828984581?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.99",
+          "attributes": {
+            "amount": "0.99",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2026 11851969 Records DK"
+        },
+        "title": {
+          "label": "Who Is Your God - Bismark music"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/who-is-your-god/6828984581?i=6828984582&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/f2/f5/22f2f507-d517-4c54-7166-70d7a481f22e/mzaf_4534398762546659490.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/who-is-your-god/6828984581?i=6828984582&uo=2",
+          "attributes": {
+            "im:id": "6828984582"
+          }
+        },
+        "im:artist": {
+          "label": "Bismark music",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/bismark-music/6827543156?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "10",
+            "term": "Singer/Songwriter",
+            "scheme": "https://music.apple.com/us/genre/music-singer-songwriter/id10?uo=2",
+            "label": "Singer/Songwriter"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-10-30T05:00:00-07:00",
+          "attributes": {
+            "label": "October 30, 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Underneath the Tree"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Wrapped In Red"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/wrapped-in-red/720861443?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$1.29",
+          "attributes": {
+            "amount": "1.29",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 2013 RCA Records, a division of Sony Music Entertainment"
+        },
+        "title": {
+          "label": "Underneath the Tree - Kelly Clarkson"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/22/f2/db22f256-aa1b-9d19-dbb5-f1f0d77fe0a0/mzaf_2336585480409775230.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445&uo=2",
+          "attributes": {
+            "im:id": "720861445"
+          }
+        },
+        "im:artist": {
+          "label": "Kelly Clarkson",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/kelly-clarkson/316265?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "8",
+            "term": "Holiday",
+            "scheme": "https://music.apple.com/us/genre/music-holiday/id8?uo=2",
+            "label": "Holiday"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2013-10-25T00:00:00-07:00",
+          "attributes": {
+            "label": "October 25, 2013"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Last Christmas (Single Version)"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "im:collection": {
+          "im:name": {
+            "label": "Last Christmas - Single"
+          },
+          "link": {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/last-christmas-single/202117886?uo=2"
+            }
+          },
+          "im:contentType": {
+            "im:contentType": {
+              "attributes": {
+                "term": "Album",
+                "label": "Album"
+              }
+            },
+            "attributes": {
+              "term": "Music",
+              "label": "Music"
+            }
+          }
+        },
+        "im:price": {
+          "label": "$0.69",
+          "attributes": {
+            "amount": "0.69",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "im:contentType": {
+            "attributes": {
+              "term": "Track",
+              "label": "Track"
+            }
+          },
+          "attributes": {
+            "term": "Music",
+            "label": "Music"
+          }
+        },
+        "rights": {
+          "label": "℗ 1984 Sony Music Entertainment (UK) Ltd."
+        },
+        "title": {
+          "label": "Last Christmas (Single Version) - Wham!"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984&uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "30000"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "audio/x-m4a",
+              "href": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984&uo=2",
+          "attributes": {
+            "im:id": "202117984"
+          }
+        },
+        "im:artist": {
+          "label": "Wham!",
+          "attributes": {
+            "href": "https://music.apple.com/us/artist/wham/548421?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "8",
+            "term": "Holiday",
+            "scheme": "https://music.apple.com/us/genre/music-holiday/id8?uo=2",
+            "label": "Holiday"
+          }
+        },
+        "im:releaseDate": {
+          "label": "1984-12-01T04:00:00-07:00",
+          "attributes": {
+            "label": "December 1, 1984"
+          }
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-01T16:12:48-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Top Songs"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewTop?cc=us&id=1&popId=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://mzstoreservices-st.itunes.apple.com/WebObjects/MZStoreServices.woa/ws/RSS/topsongs/limit=10/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://mzstoreservices-st.itunes.apple.com/WebObjects/MZStoreServices.woa/ws/RSS/topsongs/limit=10/json"
+    }
+  }
+}

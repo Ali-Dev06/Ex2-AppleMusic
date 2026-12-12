@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 10 Songs</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e1b4b);
+      color: #f1f5f9;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    header { text-align: center; margin-bottom: 40px; }
+    header h1 {
+      font-size: 2.2rem;
+      background: linear-gradient(90deg, #f472b6, #818cf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    header p { color: #94a3b8; margin-top: 8px; font-size: 0.9rem; }
+
+    #list, #my-list {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 16px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(129, 140, 248, 0.25);
+    }
+
+    .rank {
+      position: absolute;
+      top: -10px; left: -10px;
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f472b6, #818cf8);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    .cover {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+
+    .name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      display: block;
+    }
+    a.name:hover { color: #f472b6; }
+
+    .artist { color: #94a3b8; font-size: 0.9rem; margin: 4px 0 12px; }
+
+    .tags { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    .tag {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(129, 140, 248, 0.2);
+      color: #c7d2fe;
+    }
+    .tag.price { background: rgba(52, 211, 153, 0.2); color: #6ee7b7; }
+
+    audio { width: 100%; height: 36px; }
+
+    .msg { text-align: center; color: #94a3b8; grid-column: 1 / -1; }
+
+    .section-title { text-align: center; margin: 50px 0 20px; }
+
+    .add {
+      max-width: 500px;
+      margin: 50px auto 0;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+    }
+    .add h2 { margin-bottom: 16px; }
+    .add input {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f1f5f9;
+      font-size: 0.95rem;
+    }
+    .add input::placeholder { color: #94a3b8; }
+    .add button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #f472b6, #818cf8);
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #form-msg { margin-top: 12px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="title">Top 10 Songs</h1>
+    <p id="updated"></p>
+  </header>
+
+  <main id="list">
+    <p class="msg">Loading...</p>
+  </main>
+
+  <section class="add">
+    <h2>Add your song</h2>
+    <form id="song-form">
+      <input type="text" id="f-name" placeholder="Song title" required>
+      <input type="text" id="f-artist" placeholder="Artist" required>
+      <input type="text" id="f-genre" placeholder="Genre (Pop, Rap...)">
+      <input type="text" id="f-price" placeholder="Price (e.g. $0.99)">
+      <button type="submit">Add song</button>
+    </form>
+    <p id="form-msg"></p>
+  </section>
+
+  <h2 class="section-title">My songs</h2>
+  <main id="my-list">
+    <p class="msg">Loading...</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
