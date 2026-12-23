@@ -53,15 +53,5 @@ Le parcours d'une demande : **route → contrôleur → service → fournisseur*
 
 La version 1 correspond au commit `8628c3f`, la version 2 au commit `13d7342`.
 
-## Limites
-
-- Les chansons ajoutées sont gardées en mémoire : elles sont perdues au redémarrage.
-- Deezer ne fournit ni genre ni prix.
-- Les extraits audio de Deezer expirent : la copie de secours n'en a pas.
-
 ## Documentation
-
-- [Explication du projet et diagrammes](docs/explanation.md)
-- [Explication du code](docs/code_explanation.md) (rédigée avant l'ajout des services)
-- [Déroulement du Top 10](docs/workflow_top10.md)
 - Diagrammes en PNG : [version 1](diagrams/version1/) et [version 2](diagrams/version2/)
