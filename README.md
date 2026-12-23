@@ -24,7 +24,7 @@ Si un conteneur `songs` existe déjà, le supprimer avec `docker rm -f songs`.
 ├── providers/       appellent Apple ou Deezer et traduisent leur format
 ├── backups/         copies de secours des classements
 ├── public/          page web (index.html, script.js)
-├── diagrams/        diagrammes en PNG
+├── diagrams/        diagrammes en PNG (version1/ et version2/)
 └── docs/            documentation détaillée
 ```
 
@@ -64,4 +64,4 @@ La version 1 correspond au commit `8628c3f`, la version 2 au commit `13d7342`.
 - [Explication du projet et diagrammes](docs/explanation.md)
 - [Explication du code](docs/code_explanation.md) (rédigée avant l'ajout des services)
 - [Déroulement du Top 10](docs/workflow_top10.md)
-- [Diagrammes en PNG](diagrams/)
+- Diagrammes en PNG : [version 1](diagrams/version1/) et [version 2](diagrams/version2/)
