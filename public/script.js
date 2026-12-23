@@ -1,53 +1,63 @@
-// ---------- Apple Top 10 (GET) ----------
+// ---------- Top 10 of the chosen provider (GET) ----------
 
-const API_URL = "/api/songs";
+const providerSelect = document.getElementById("provider");
 
-fetch(API_URL)
-  .then((res) => res.json())
-  .then((data) => {
-    document.getElementById("title").textContent = data.feed.title.label;
-    document.getElementById("updated").textContent =
-      "Updated: " + new Date(data.feed.updated.label).toLocaleDateString();
+function loadTopSongs() {
+  const id = providerSelect.value;
+  document.getElementById("title").textContent = "Top 10 Songs";
+  document.getElementById("updated").textContent = "";
+  document.getElementById("list").innerHTML = `<p class="msg">Loading...</p>`;
 
-    const list = document.getElementById("list");
+  fetch("/api/songs?provider=" + id)
+    .then((res) => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .then((data) => {
+      // The user changed the list while we were waiting: ignore this answer
+      if (id !== providerSelect.value) return;
 
-    list.innerHTML = data.feed.entry
-      .map((song, i) => {
-        const name = song["im:name"].label;
-        const artist = song["im:artist"].label;
-        const cover = song["im:image"][2].label;
-        const genre = song.category.attributes.label;
-        const price = song["im:price"].label;
-        const link = song.link[0].attributes.href;
-        const preview = song.link[1].attributes.href;
+      document.getElementById("title").textContent = data.title;
+      document.getElementById("updated").textContent =
+        "Updated: " + new Date(data.updated).toLocaleDateString() +
+        (data.source === "backup" ? " (saved copy)" : "");
 
-        return `
-          <div class="card">
-            <div class="rank">${i + 1}</div>
-            <img class="cover" src="${cover}" alt="cover">
-            <a class="name" href="${link}" target="_blank">${name}</a>
-            <div class="artist">${artist}</div>
-            <div class="tags">
-              <span class="tag">${genre}</span>
-              <span class="tag price">${price}</span>
-            </div>
-            <audio controls preload="none" src="${preview}"></audio>
-          </div>`;
-      })
-      .join("");
+      const list = document.getElementById("list");
 
-    // Only 1 song plays at a time
-    const players = document.querySelectorAll("audio");
-    players.forEach((p) =>
-      p.addEventListener("play", () =>
-        players.forEach((o) => o !== p && o.pause())
-      )
-    );
-  })
-  .catch((err) => {
-    document.getElementById("list").innerHTML =
-      `<p class="msg">Error: ${err}</p>`;
-  });
+      list.innerHTML = data.songs
+        .map(
+          (song, i) => `
+            <div class="card">
+              <div class="rank">${i + 1}</div>
+              <img class="cover" src="${escapeHTML(song.cover)}" alt="cover">
+              <a class="name" href="${escapeHTML(song.link)}" target="_blank">${escapeHTML(song.title)}</a>
+              <div class="artist">${escapeHTML(song.artist)}</div>
+              <div class="tags">
+                ${song.genre ? `<span class="tag">${escapeHTML(song.genre)}</span>` : ""}
+                ${song.price ? `<span class="tag price">${escapeHTML(song.price)}</span>` : ""}
+              </div>
+              ${song.preview ? `<audio controls preload="none" src="${escapeHTML(song.preview)}"></audio>` : ""}
+            </div>`
+        )
+        .join("");
+
+      // Only 1 song plays at a time
+      const players = document.querySelectorAll("audio");
+      players.forEach((p) =>
+        p.addEventListener("play", () =>
+          players.forEach((o) => o !== p && o.pause())
+        )
+      );
+    })
+    .catch((err) => {
+      if (id !== providerSelect.value) return;
+      document.getElementById("list").innerHTML =
+        `<p class="msg">Error: ${err}</p>`;
+    });
+}
+
+providerSelect.addEventListener("change", loadTopSongs);
+loadTopSongs();
 
 // ---------- My songs (GET + POST) ----------
 
@@ -55,7 +65,7 @@ fetch(API_URL)
 function escapeHTML(text) {
   const div = document.createElement("div");
   div.textContent = text;
-  return div.innerHTML;
+  return div.innerHTML.replace(/"/g, "&quot;");
 }
 
 const myList = document.getElementById("my-list");

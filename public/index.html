@@ -25,6 +25,17 @@
     }
     header p { color: #94a3b8; margin-top: 8px; font-size: 0.9rem; }
 
+    #provider {
+      margin-top: 16px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: #1e1b4b;
+      color: #f1f5f9;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
     #list, #my-list {
       max-width: 1000px;
       margin: 0 auto;
@@ -130,6 +141,10 @@
   <header>
     <h1 id="title">Top 10 Songs</h1>
     <p id="updated"></p>
+    <select id="provider" aria-label="Music provider">
+      <option value="apple">Apple</option>
+      <option value="deezer">Deezer</option>
+    </select>
   </header>
 
   <main id="list">
