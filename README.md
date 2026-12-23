@@ -15,7 +15,7 @@ Ouvrir ensuite http://localhost:8081.
 
 Si un conteneur `songs` existe déjà, le supprimer avec `docker rm -f songs`.
 
-## Architecture (version 2)
+## Architecture (version 1)
 
 ```
 ├── server.js        démarrage et routes
@@ -24,7 +24,7 @@ Si un conteneur `songs` existe déjà, le supprimer avec `docker rm -f songs`.
 ├── providers/       appellent Apple ou Deezer et traduisent leur format
 ├── backups/         copies de secours des classements
 ├── public/          page web (index.html, script.js)
-├── diagrams/        diagrammes en PNG (version1/ et version2/)
+├── diagrams/        diagrammes en PNG (version0/ et version1/)
 └── docs/            documentation détaillée
 ```
 
@@ -38,9 +38,9 @@ Le parcours d'une demande : **route → contrôleur → service → fournisseur*
 | GET | `/api/my-songs` | chansons ajoutées |
 | POST | `/api/my-songs` | ajouter une chanson : `name` et `artist` obligatoires, `genre` et `price` facultatifs |
 
-## Version 1 et version 2
+## Version 0 et version 1
 
-| Sujet | Version 1 | Version 2 |
+| Sujet | Version 0 | Version 1 |
 |---|---|---|
 | Fournisseurs | Apple seulement | Apple et Deezer, au choix dans une liste |
 | Code du serveur | tout dans `server.js` | routes, contrôleurs, services et fournisseurs séparés |
@@ -51,7 +51,7 @@ Le parcours d'une demande : **route → contrôleur → service → fournisseur*
 | Texte des classements | non protégé | échappé avant affichage (XSS) |
 | Ajout d'une chanson | une valeur non textuelle provoque une erreur | valeur refusée (400) |
 
-La version 1 correspond au commit `8628c3f`, la version 2 au commit `13d7342`.
+La version 0 correspond au commit `8628c3f`, la version 1 au commit `13d7342`.
 
 ## Documentation
-- Diagrammes en PNG : [version 1](diagrams/version1/) et [version 2](diagrams/version2/)
+- Diagrammes en PNG : [version 0](diagrams/version0/) et [version 1](diagrams/version1/)
